@@ -1,0 +1,54 @@
+{
+  "greetings": {
+    "keywords": ["hello", "hi", "hey", "hii"],
+    "answer": "👋 Hello! Welcome to Picksy! I'm your smart shopping assistant. How can I help you today?"
+  },
+  "order": {
+    "keywords": ["order", "track", "tracking", "package", "delivery status"],
+    "answer": "📦 To track your order, open My Orders, select your order and click Track Order. Your order status will be displayed there."
+  },
+  "shipping": {
+    "keywords": ["shipping", "delivery", "deliver", "arrive"],
+    "answer": "🚚 Picksy demo standard delivery takes approximately 3–7 business days. Express delivery may take 1–3 business days. Actual delivery times may vary."
+  },
+  "return": {
+    "keywords": ["return", "exchange", "replace", "replacement"],
+    "answer": "🔄 Our demo return policy allows eligible products to be returned within 7 days of delivery. Visit My Orders and select Return or Exchange."
+  },
+  "refund": {
+    "keywords": ["refund", "money back", "reimbursement"],
+    "answer": "💰 Refunds are processed after the returned product passes the required checks. The processing time depends on your payment method."
+  },
+  "payment": {
+    "keywords": ["payment", "upi", "card", "cash", "cod", "pay"],
+    "answer": "💳 Picksy demo supports UPI, debit cards, credit cards and Cash on Delivery. Availability may depend on your order and location."
+  },
+  "cancel": {
+    "keywords": ["cancel", "cancellation"],
+    "answer": "❌ You can request cancellation for eligible orders before dispatch. Go to My Orders, select your order and choose Cancel Order."
+  },
+  "account": {
+    "keywords": ["account", "login", "password", "register", "sign in"],
+    "answer": "👤 You can create an account using your email address. If you forget your password, select Forgot Password on the login page."
+  },
+  "contact": {
+    "keywords": ["contact", "support", "customer care", "help", "email"],
+    "answer": "📞 Welcome to Picksy Support! This demo chatbot can answer common shopping questions. Add your official customer support details when deploying."
+  },
+  "product": {
+    "keywords": ["product", "products", "quality", "features", "details"],
+    "answer": "🛍️ You can explore product descriptions, features, specifications, available sizes, colors and pricing information on the product page."
+  },
+  "discount": {
+    "keywords": ["discount", "coupon", "offer", "promo", "sale"],
+    "answer": "🎁 Check the Offers section for available promotions. Some coupons may have minimum order requirements and expiry dates."
+  },
+  "thanks": {
+    "keywords": ["thank", "thanks", "thank you"],
+    "answer": "💜 You're welcome! Happy shopping with Picksy!"
+  },
+  "goodbye": {
+    "keywords": ["bye", "goodbye"],
+    "answer": "👋 Thank you for visiting Picksy. Have a wonderful day!"
+  }
+}
